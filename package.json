@@ -23,6 +23,6 @@
   "devDependencies": {
     "textlint": "16.2.6",
     "textlint-rule-preset-ja-spacing": "3.1.0",
-    "textlint-rule-preset-ja-technical-writing": "12.1.0"
+    "textlint-rule-preset-ja-technical-writing": "13.0.0"
   }
 }
